@@ -1,6 +1,7 @@
 // Builds the deployable site in src/ from the sources in site/.
 //   site/pages/      page bodies (Spanish text, with data-i18n keys)
 //   site/partials/   header, mobile menu and footer shared by every page
+//   site/config.json settings, such as the Formspree form ID for the contact form
 //   site/i18n/       translations: common.json (menu, footer), pages/*.json, meta.json (titles, descriptions)
 // Output: Spanish at /, English at /en/, Portuguese at /pt/, plus sitemap.xml.
 // Run `npm run build` after editing anything in site/, then commit the changes in src/.
@@ -30,10 +31,15 @@ const walk = d => fs.readdirSync(d, { withFileTypes: true })
 
 const common = readJSON(path.join(SITE, 'i18n/common.json'));
 const meta = readJSON(path.join(SITE, 'i18n/meta.json'));
+const config = readJSON(path.join(SITE, 'config.json'));
 const partials = Object.fromEntries(
   fs.readdirSync(path.join(SITE, 'partials')).map(f => [f.replace(/\.html$/, ''), fs.readFileSync(path.join(SITE, 'partials', f), 'utf8').trimEnd()])
 );
 partials.scripts = '<script src="/assets/js/nav.js" defer></script>';
+// The contact form appears only once a Formspree form ID is set in site/config.json.
+const formId = (config.formspreeId || '').trim();
+if (formId && !/^[A-Za-z0-9]+$/.test(formId)) throw new Error('site/config.json: formspreeId should be letters and digits only');
+partials['contact-form'] = formId ? partials['contact-form'].replace('{{formspreeId}}', formId) : '';
 
 const pages = walk(path.join(SITE, 'pages')).filter(f => f.endsWith('.html')).sort().map(file => {
   const rel = path.relative(path.join(SITE, 'pages'), file).split(path.sep).join('/');
@@ -47,16 +53,16 @@ const localHref = h => h.startsWith('/') && !h.startsWith('//') && !/^\/(assets|
 
 const written = [];
 for (const page of pages) {
-  const src = fs.readFileSync(page.file, 'utf8').replace(/<!-- include:([\w-]+) -->/g, (m, name) => {
+  const src = fs.readFileSync(page.file, 'utf8').replace(/([ \t]*)<!-- include:([\w-]+) -->(\n?)/g, (m, indent, name, nl) => {
     if (!(name in partials)) throw new Error(`${page.rel}: unknown include ${name}`);
-    return partials[name];
+    return partials[name] ? indent + partials[name] + nl : '';
   });
   const pageDict = readJSON(path.join(SITE, 'i18n/pages', page.slug + '.json'));
   const isHome = page.slug === 'home';
 
   for (const [lang, L] of Object.entries(LANGS)) {
     const dict = { ...common[lang], ...(pageDict[lang] || {}) };
-    const $ = cheerio.load(src);
+    const $ = cheerio.load(src.replace(/\{\{lang\}\}/g, lang));
     const missing = [];
 
     $('[data-i18n]').each((_, el) => {
