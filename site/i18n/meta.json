@@ -1,0 +1,62 @@
+{
+  "home": {
+    "es": {"title": "Gemino Advisory — Asesoría Independiente en Riesgo, Gobernanza y Cumplimiento ALD/CFT", "og": "Gemino Advisory — Strategic Risk & Compliance", "description": "Gemino Advisory es la firma boutique independiente que ayuda a bancos, financieras, aseguradoras y grupos corporativos en Guatemala y Centroamérica a demostrar —con evidencia— que su programa de cumplimiento ALD/CFT funciona. Metodología DDQR™, Risk Memo Express y evaluación independiente de efectividad."},
+    "en": {"title": "Gemino Advisory — Independent Risk, Governance and AML/CFT Compliance Advisory", "og": "Gemino Advisory — Strategic Risk & Compliance", "description": "Gemino Advisory is the independent boutique firm that helps banks, lenders, insurers and corporate groups in Guatemala and Central America prove, with evidence, that their AML/CFT compliance program works. DDQR™ methodology, Risk Memo Express and independent effectiveness assessments."},
+    "pt": {"title": "Gemino Advisory — Assessoria Independente em Risco, Governança e Compliance PLD/FT", "og": "Gemino Advisory — Strategic Risk & Compliance", "description": "A Gemino Advisory é a firma boutique independente que ajuda bancos, financeiras, seguradoras e grupos empresariais na Guatemala e na América Central a demonstrar, com evidência, que seu programa de compliance PLD/FT funciona. Metodologia DDQR™, Risk Memo Express e avaliação independente de efetividade."}
+  },
+  "servicios": {
+    "es": {"title": "Servicios", "description": "Seis líneas de servicio en riesgo, gobernanza y cumplimiento ALD/CFT: diagnóstico, preparación regulatoria, diseño de marco, evaluación independiente (DDQR™), gobierno y cultura, y acceso a financiamiento."},
+    "en": {"title": "Services", "description": "Six service lines in risk, governance and AML/CFT compliance: diagnostic, regulatory preparation, framework design, independent evaluation (DDQR™), governance and culture, and access to financing."},
+    "pt": {"title": "Serviços", "description": "Seis linhas de serviço em risco, governança e compliance PLD/FT: diagnóstico, preparação regulatória, desenho do marco, avaliação independente (DDQR™), governança e cultura, e acesso a financiamento."}
+  },
+  "servicios__diagnostico-exposicion-regulatoria": {
+    "es": {"title": "Diagnóstico de Cumplimiento y Exposición Regulatoria", "description": "Risk Memo Express en 48 horas y AML Readiness Diagnostic: determine si su empresa es Persona Obligada bajo el Decreto 15-2026 y qué tan expuesta está."},
+    "en": {"title": "Compliance Diagnostic and Regulatory Exposure Assessment", "description": "Risk Memo Express in 48 hours and AML Readiness Diagnostic: find out whether your company is an Obligated Person under Decree 15-2026 and how exposed it is."},
+    "pt": {"title": "Diagnóstico de Compliance e Exposição Regulatória", "description": "Risk Memo Express em 48 horas e AML Readiness Diagnostic: saiba se sua empresa é Pessoa Obrigada nos termos do Decreto 15-2026 e qual é o seu grau de exposição."}
+  },
+  "servicios__preparacion-nuevas-exigencias": {
+    "es": {"title": "Preparación y Adaptación a Nuevas Exigencias Regulatorias", "description": "Roadmap de cumplimiento frente al Decreto 15-2026: determinación de Persona Obligada, interpretación regulatoria y modelo objetivo de cumplimiento con responsables y fechas."},
+    "en": {"title": "Preparation and Adaptation to New Regulatory Requirements", "description": "Compliance roadmap for Decree 15-2026: Obligated Person determination, regulatory interpretation and a target compliance model with owners and dates."},
+    "pt": {"title": "Preparação e Adaptação a Novas Exigências Regulatórias", "description": "Roadmap de compliance para o Decreto 15-2026: determinação de Pessoa Obrigada, interpretação regulatória e modelo-alvo de compliance com responsáveis e prazos."}
+  },
+  "servicios__diseno-marco-ald-cft": {
+    "es": {"title": "Diseño y Fortalecimiento del Marco ALD/CFT", "description": "Diseño de políticas, matriz de controles y gobierno de cumplimiento bajo un enfoque basado en riesgo. La línea que construye — nunca se evalúa a sí misma."},
+    "en": {"title": "Design and Strengthening of the AML/CFT Framework", "description": "Policy design, control matrix and compliance governance under a risk-based approach. The line that builds, and never evaluates its own work."},
+    "pt": {"title": "Desenho e Fortalecimento do Marco PLD/FT", "description": "Desenho de políticas, matriz de controles e governança de compliance com abordagem baseada em risco. A linha que constrói, e nunca avalia o próprio trabalho."}
+  },
+  "servicios__evaluacion-independiente-efectividad": {
+    "es": {"title": "Evaluación Independiente y Efectividad del Sistema de Cumplimiento", "description": "Línea insignia de Gemino Advisory: muestreo estadístico, testing de expedientes y re-ejecución independiente bajo la metodología propia DDQR™, con el estándar de QA de banca internacional."},
+    "en": {"title": "Independent Evaluation and Effectiveness of the Compliance System", "description": "Gemino Advisory's flagship line: statistical sampling, file testing and independent re-performance under the proprietary DDQR™ methodology, to the QA standard of international banking."},
+    "pt": {"title": "Avaliação Independente e Efetividade do Sistema de Compliance", "description": "Linha principal da Gemino Advisory: amostragem estatística, teste de dossiês e reexecução independente com a metodologia própria DDQR™, no padrão de QA da banca internacional."}
+  },
+  "servicios__gobierno-cultura-riesgos": {
+    "es": {"title": "Gobierno, Cultura y Gestión Integral de Riesgos", "description": "Framework de gobierno de cumplimiento, modelo de reporting a la alta dirección e indicadores de madurez — cumplimiento integrado al negocio, no una función aislada."},
+    "en": {"title": "Governance, Culture and Integrated Risk Management", "description": "Compliance governance framework, senior management reporting model and maturity indicators: compliance built into the business, not an isolated function."},
+    "pt": {"title": "Governança, Cultura e Gestão Integral de Riscos", "description": "Framework de governança de compliance, modelo de reporte à alta administração e indicadores de maturidade: compliance integrado ao negócio, não uma função isolada."}
+  },
+  "servicios__acceso-financiamiento": {
+    "es": {"title": "Acceso a Financiamiento y Relación con Terceros", "description": "Preparación para due diligence de bancos de desarrollo, banca corresponsal e inversionistas: readiness institucional, documentación y acompañamiento durante la revisión externa."},
+    "en": {"title": "Access to Financing and Third-Party Relations", "description": "Preparation for due diligence by development banks, correspondent banks and investors: institutional readiness, documentation and support during the external review."},
+    "pt": {"title": "Acesso a Financiamento e Relacionamento com Terceiros", "description": "Preparação para due diligence de bancos de desenvolvimento, bancos correspondentes e investidores: prontidão institucional, documentação e acompanhamento durante a revisão externa."}
+  },
+  "metodologia-ddqr": {
+    "es": {"title": "Metodología DDQR™", "description": "DDQR™: protocolo propio de muestreo estadístico, testing de expedientes y re-ejecución independiente para evaluar la efectividad de programas AML/KYC."},
+    "en": {"title": "DDQR™ Methodology", "description": "DDQR™: a proprietary protocol of statistical sampling, file testing and independent re-performance to assess the effectiveness of AML/KYC programs."},
+    "pt": {"title": "Metodologia DDQR™", "description": "DDQR™: protocolo próprio de amostragem estatística, teste de dossiês e reexecução independente para avaliar a efetividade de programas AML/KYC."}
+  },
+  "fundador": {
+    "es": {"title": "Daniel Gemino, Fundador", "description": "Daniel Gemino, Director y Consultor Principal de Gemino Advisory: trayectoria en Deutsche Bank, KPMG, SMBC Group, Natixis e ING, LL.M. de Fordham University."},
+    "en": {"title": "Daniel Gemino, Founder", "description": "Daniel Gemino, Director and Principal Consultant of Gemino Advisory: career at Deutsche Bank, KPMG, SMBC Group, Natixis and ING, LL.M. from Fordham University."},
+    "pt": {"title": "Daniel Gemino, Fundador", "description": "Daniel Gemino, Diretor e Consultor Principal da Gemino Advisory: trajetória no Deutsche Bank, KPMG, SMBC Group, Natixis e ING, LL.M. pela Fordham University."}
+  },
+  "recursos": {
+    "es": {"title": "Recursos", "description": "Artículos técnicos de autoría propia sobre prevención de lavado de dinero, cumplimiento, inversión y confianza institucional en Guatemala."},
+    "en": {"title": "Resources", "description": "Original technical articles on anti-money laundering, compliance, investment and institutional trust in Guatemala."},
+    "pt": {"title": "Recursos", "description": "Artigos técnicos de autoria própria sobre prevenção à lavagem de dinheiro, compliance, investimento e confiança institucional na Guatemala."}
+  },
+  "404": {
+    "es": {"title": "Página no encontrada"},
+    "en": {"title": "Page not found"},
+    "pt": {"title": "Página não encontrada"}
+  }
+}

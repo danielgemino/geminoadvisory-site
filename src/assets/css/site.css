@@ -314,6 +314,7 @@ footer{background:var(--navy-dark);border-top:1px solid var(--navy-border);color
   font-weight:700;font-size:.72rem;letter-spacing:.03em;padding:.4rem .7rem;cursor:pointer;
   transition:background .15s,color .15s;line-height:1;}
 .lang-btn+.lang-btn{border-left:1px solid var(--navy);}
+a.lang-btn{display:inline-flex;align-items:center;text-decoration:none;}
 .lang-btn.active{background:var(--navy);color:#fff;}
 .lang-btn:hover:not(.active){background:var(--highlight);}
 .lang-toggle-mobile{margin-bottom:1.25rem;}
