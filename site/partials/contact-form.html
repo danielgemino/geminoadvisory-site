@@ -1,0 +1,24 @@
+<form class="contact-form reveal" id="contactForm" action="https://formspree.io/f/{{formspreeId}}" method="POST" novalidate>
+        <h3 data-i18n="form.h3">Escríbanos</h3>
+        <div class="form-grid">
+          <label><span data-i18n="form.name">Nombre</span>
+            <input type="text" name="name" autocomplete="name" required maxlength="120"></label>
+          <label><span data-i18n="form.email">Correo electrónico</span>
+            <input type="email" name="email" autocomplete="email" required maxlength="160"></label>
+          <label class="full"><span data-i18n="form.org">Organización (opcional)</span>
+            <input type="text" name="organization" autocomplete="organization" maxlength="160"></label>
+          <label class="full"><span data-i18n="form.message">¿En qué podemos ayudarle?</span>
+            <textarea name="message" rows="5" required maxlength="4000"></textarea></label>
+        </div>
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_subject" value="Nuevo mensaje desde geminoadvisory.com">
+        <input type="hidden" name="language" value="{{lang}}">
+        <p class="form-note" data-i18n="form.note">Sus datos se usan solo para responder a su mensaje y se envían mediante Formspree.</p>
+        <button type="submit" class="btn btn-gold" data-i18n="form.submit">Enviar mensaje</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <span class="form-msg" hidden data-msg="sending" data-i18n="form.sending">Enviando…</span>
+        <span class="form-msg" hidden data-msg="ok" data-i18n="form.ok">Gracias. Recibimos su mensaje y le responderemos pronto.</span>
+        <span class="form-msg" hidden data-msg="invalid" data-i18n="form.invalid">Revise los campos marcados: nombre, correo válido y mensaje son obligatorios.</span>
+        <span class="form-msg" hidden data-msg="error" data-i18n="form.error">No pudimos enviar el mensaje. Escríbanos a info@geminoadvisory.com.</span>
+      </form>
+      <script src="/assets/js/contact.js" defer></script>

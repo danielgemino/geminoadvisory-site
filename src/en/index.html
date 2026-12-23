@@ -383,6 +383,30 @@
           <a class="btn btn-outline-navy" href="https://www.linkedin.com/company/gemino-advisory/" target="_blank" rel="noopener">Follow on LinkedIn</a>
         </div>
       </div>
+      <form class="contact-form reveal" id="contactForm" action="https://formspree.io/f/mpprooql" method="POST" novalidate="">
+        <h3>Write to us</h3>
+        <div class="form-grid">
+          <label><span>Name</span>
+            <input type="text" name="name" autocomplete="name" required="" maxlength="120"></label>
+          <label><span>Email</span>
+            <input type="email" name="email" autocomplete="email" required="" maxlength="160"></label>
+          <label class="full"><span>Organization (optional)</span>
+            <input type="text" name="organization" autocomplete="organization" maxlength="160"></label>
+          <label class="full"><span>How can we help?</span>
+            <textarea name="message" rows="5" required="" maxlength="4000"></textarea></label>
+        </div>
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="_subject" value="Nuevo mensaje desde geminoadvisory.com">
+        <input type="hidden" name="language" value="en">
+        <p class="form-note">Your details are used only to reply to your message and are sent through Formspree.</p>
+        <button type="submit" class="btn btn-gold">Send message</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <span class="form-msg" hidden="" data-msg="sending">Sending…</span>
+        <span class="form-msg" hidden="" data-msg="ok">Thank you. We received your message and will reply soon.</span>
+        <span class="form-msg" hidden="" data-msg="invalid">Please check the highlighted fields: name, a valid email and a message are required.</span>
+        <span class="form-msg" hidden="" data-msg="error">We couldn't send your message. Please write to info@geminoadvisory.com.</span>
+      </form>
+      <script src="/assets/js/contact.js" defer=""></script>
       <p class="closing-line">Confidential · Senior · Independent.</p>
     </div>
   </section>

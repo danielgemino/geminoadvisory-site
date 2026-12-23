@@ -24,6 +24,10 @@ Static site for Gemino Advisory, deployed on Cloudflare (Workers static assets, 
 
 A new text needs a `data-i18n="some.key"` attribute in the page and that key in all three languages in the page's JSON file; the build stops if a translation is missing.
 
+## Contact form
+
+The form on the home page sends messages through [Formspree](https://formspree.io). It stays hidden until `formspreeId` in `site/config.json` holds the form's ID (the part after `/f/` in the Formspree endpoint). Set it, run `npm run build`, and commit.
+
 ## Local preview
 
 `npx wrangler dev` serves `src/` with the same headers and 404 handling as production.

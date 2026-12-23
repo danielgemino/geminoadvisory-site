@@ -107,7 +107,18 @@
     "closing.telefono": "Teléfono",
     "closing.btn1": "Escribir a Gemino Advisory",
     "closing.btn2": "Seguir en LinkedIn",
-    "closing.line": "Confidencial · Senior · Independiente."
+    "closing.line": "Confidencial · Senior · Independiente.",
+    "form.h3": "Escríbanos",
+    "form.name": "Nombre",
+    "form.email": "Correo electrónico",
+    "form.org": "Organización (opcional)",
+    "form.message": "¿En qué podemos ayudarle?",
+    "form.note": "Sus datos se usan solo para responder a su mensaje y se envían mediante Formspree.",
+    "form.submit": "Enviar mensaje",
+    "form.sending": "Enviando…",
+    "form.ok": "Gracias. Recibimos su mensaje y le responderemos pronto.",
+    "form.invalid": "Revise los campos marcados: nombre, correo válido y mensaje son obligatorios.",
+    "form.error": "No pudimos enviar el mensaje. Escríbanos a info@geminoadvisory.com."
   },
   "en": {
     "hero.eyebrow": "Independent advisory · Risk, governance and AML/CFT compliance",
@@ -217,7 +228,18 @@
     "closing.telefono": "Phone",
     "closing.btn1": "Write to Gemino Advisory",
     "closing.btn2": "Follow on LinkedIn",
-    "closing.line": "Confidential · Senior · Independent."
+    "closing.line": "Confidential · Senior · Independent.",
+    "form.h3": "Write to us",
+    "form.name": "Name",
+    "form.email": "Email",
+    "form.org": "Organization (optional)",
+    "form.message": "How can we help?",
+    "form.note": "Your details are used only to reply to your message and are sent through Formspree.",
+    "form.submit": "Send message",
+    "form.sending": "Sending…",
+    "form.ok": "Thank you. We received your message and will reply soon.",
+    "form.invalid": "Please check the highlighted fields: name, a valid email and a message are required.",
+    "form.error": "We couldn't send your message. Please write to info@geminoadvisory.com."
   },
   "pt": {
     "hero.eyebrow": "Assessoria independente · Risco, governança e compliance PLD/FT",
@@ -327,6 +349,17 @@
     "closing.telefono": "Telefone",
     "closing.btn1": "Escrever para a Gemino Advisory",
     "closing.btn2": "Seguir no LinkedIn",
-    "closing.line": "Confidencial · Sênior · Independente."
+    "closing.line": "Confidencial · Sênior · Independente.",
+    "form.h3": "Escreva para nós",
+    "form.name": "Nome",
+    "form.email": "E-mail",
+    "form.org": "Organização (opcional)",
+    "form.message": "Como podemos ajudar?",
+    "form.note": "Seus dados são usados apenas para responder à sua mensagem e são enviados pelo Formspree.",
+    "form.submit": "Enviar mensagem",
+    "form.sending": "Enviando…",
+    "form.ok": "Obrigado. Recebemos sua mensagem e responderemos em breve.",
+    "form.invalid": "Verifique os campos destacados: nome, e-mail válido e mensagem são obrigatórios.",
+    "form.error": "Não foi possível enviar sua mensagem. Escreva para info@geminoadvisory.com."
   }
 }
