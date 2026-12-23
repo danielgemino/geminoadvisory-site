@@ -1,0 +1,20 @@
+{
+  "es": {
+    "nf.eyebrow": "Error 404",
+    "nf.h1": "No encontramos esta página",
+    "nf.lead": "Es posible que el enlace haya cambiado o que la dirección tenga un error.",
+    "nf.home": "Volver al inicio"
+  },
+  "en": {
+    "nf.eyebrow": "Error 404",
+    "nf.h1": "We couldn't find this page",
+    "nf.lead": "The link may have changed, or the address may contain a typo.",
+    "nf.home": "Back to home"
+  },
+  "pt": {
+    "nf.eyebrow": "Erro 404",
+    "nf.h1": "Não encontramos esta página",
+    "nf.lead": "É possível que o link tenha mudado ou que o endereço tenha um erro.",
+    "nf.home": "Voltar ao início"
+  }
+}

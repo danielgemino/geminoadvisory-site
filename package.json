@@ -1,0 +1,12 @@
+{
+  "name": "geminoadvisory-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  },
+  "devDependencies": {
+    "cheerio": "1.1.2"
+  }
+}
